@@ -221,7 +221,7 @@
         <span>承接外贸订单</span>
       </div>
       <div class="btn-row">
-        <a href="#contact" class="btn btn-primary">电话咨询 / 方案选型</a>
+        <a href="#contact" class="btn btn-primary">方案咨询 / 选型</a>
         <a href="#about" class="btn btn-ghost-light">到厂看机试料</a>
       </div>
     </div>
@@ -304,7 +304,7 @@
       <div class="center">
         <span class="section-tag">联系我们</span>
         <h2>咨询设备选型与生产线方案</h2>
-        <p class="lead">欢迎来电沟通物料情况、产能需求，或预约到厂看机试料。表单为静态演示，暂不在线提交，可直接电话联系。</p>
+        <p class="lead">欢迎沟通物料情况、产能需求，或预约到厂看机试料。表单为静态演示，暂不在线提交。</p>
       </div>
       <div class="contact-grid">
         <div class="contact-info" id="contactInfo"></div>
@@ -365,7 +365,6 @@
         <div>
           <h4>联系方式</h4>
           <ul>
-            <li>电话：17836901798</li>
             <li>地址：河南省郑州市巩义市</li>
             <li>支持到厂看机、现场试料</li>
           </ul>
@@ -445,9 +444,8 @@
     ];
 
     const contacts = [
-      { ico: "📞", title: "销售热线", text: "17836901798" },
       { ico: "📍", title: "公司地址", text: "河南省郑州市巩义市（可预约到厂看机、现场试料）" },
-      { ico: "🕘", title: "工作时间", text: "周一至周五，欢迎来电咨询" },
+      { ico: "🕘", title: "工作时间", text: "周一至周五，欢迎咨询" },
       { ico: "🌍", title: "业务范围", text: "国内再生资源回收企业，并承接外贸订单，产品销往 30 多个海外市场" }
     ];
 
@@ -475,7 +473,7 @@
       </div>`).join("");
 
     document.getElementById("contactInfo").innerHTML = contacts.map(c => `
-      <div class="contact-item"><div class="ico">${c.ico}</div><div><h4>${c.title}</h4><p class="${c.title === '销售热线' ? 'contact-phone' : ''}">${c.text}</p></div></div>`).join("");
+      <div class="contact-item"><div class="ico">${c.ico}</div><div><h4>${c.title}</h4><p>${c.text}</p></div></div>`).join("");
 
     /* ============ 数字滚动动画（仅对有数字的卡片） ============ */
     const statsEl = document.getElementById("statsGrid");
@@ -525,7 +523,7 @@
     /* ============ 演示表单 ============ */
     document.getElementById("contactForm").addEventListener("submit", e => {
       e.preventDefault();
-      alert("这是静态演示页面，表单暂不在线提交。如需收集客户留言，可后续接入表单服务或后端接口；也可直接拨打销售热线 17836901798。");
+      alert("这是静态演示页面，表单暂不在线提交。如需收集客户留言，可后续接入表单服务或后端接口。");
     });
   </script>
 </body>
